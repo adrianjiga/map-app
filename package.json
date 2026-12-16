@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@fontsource-variable/oxanium": "^5.3.1",
-    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "leaflet": "^1.9.4"
   },
   "devDependencies": {
